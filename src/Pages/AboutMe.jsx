@@ -53,7 +53,7 @@ function AboutMe() {
     <div className="bg-black dark:bg-white  text-white">
 
       {/* HERO SECTION */}
-      <div className="grid lg:grid-cols-2 gap-10 px-8 py-24 items-center">
+      <div className="grid lg:grid-cols-2 gap-10 px-8 py-8 items-center">
         
         {/* Profile */}
         <motion.div
@@ -101,10 +101,8 @@ function AboutMe() {
             <h1 className="text-4xl font-bold">Ajay Kere</h1>
           </div>
 
-          <p className="text-lg md:text-xl text-gray-300 dark:text-gray-500 leading-relaxed">
-            Full-Stack Developer with 3 plus years of experience building scalable web applications using React.js, Node.js, and MongoDB. 
-            Specialized in developing high-performance user interfaces, designing RESTful APIs, and optimizing applications using Redux Toolkit and Redis.
-            Experienced in building cross-platform Android applications using React Native (Expo).
+          <p className="text-lg md:text-lg text-gray-300 dark:text-gray-500 leading-relaxed">
+            Full-Stack Developer with 3+ years of experience building scalable web and mobile applications using React.js, Node.js, Java, and Spring Boot. I specialize in crafting responsive, high-performance user interfaces, designing RESTful APIs and microservices, and working with databases like MongoDB and MySQL. My background includes implementing secure JWT authentication, Razorpay payment gateways, and optimizing backend performance with Redis caching.I containerize applications using Docker and build cross-platform Android apps using React Native (Expo).
           </p>
 
           {/* Tech Tags */}
